@@ -1,0 +1,36 @@
+{
+  "files": {
+    "includes": [
+      "**",
+      "!**/node_modules",
+      "!**/dist",
+      "!**/build",
+      "!**/.next",
+      "!**/.nuxt",
+      "!**/.output",
+      "!**/.svelte-kit",
+      "!**/.wasmpod",
+      "!**/public",
+      "!**/scripts",
+      "!**/creative",
+      "!**/components/ui",
+      "!**/hooks/use-toast.ts",
+      "!**/*.gen.ts",
+      "!**/*.vue",
+      "!**/*.svelte"
+    ]
+  },
+  "formatter": { "enabled": false },
+  "assist": { "enabled": false },
+  "css": { "parser": { "tailwindDirectives": true } },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "style": "off",
+      "suspicious": { "noArrayIndexKey": "off" },
+      "complexity": { "noImportantStyles": "off" },
+      "correctness": { "noInvalidPositionAtImportRule": "off" }
+    }
+  }
+}
